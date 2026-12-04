@@ -9,18 +9,16 @@
       "description": "Как заказать грузчиков и разнорабочих на смену в Тольятти: что указать в заявке, сколько стоит час, как проверить поставщика и что делать при невыходе.",
       "reading_time": "10 мин чтения",
       "preview_url": "https://rp63.ru/blog/preview/1396275021e4/kak-zakazat-gruzchikov-na-smenu-tolyatti/"
-    },
-    {
-      "slug": "personal-na-proizvodstvo-i-sklad-zakryt-pik",
-      "path": "articles/personal-na-proizvodstvo-i-sklad-zakryt-pik.md",
-      "title": "Персонал на производство и склад в Тольятти: как закрыть пиковую нагрузку",
-      "description": "Как закрыть пик на производстве и складе в Тольятти без лишнего штата: специальности, планирование смен и что согласовать с поставщиком персонала.",
-      "reading_time": "10 мин чтения",
-      "preview_url": "https://rp63.ru/blog/preview/3aee42ee8cfb/personal-na-proizvodstvo-i-sklad-zakryt-pik/"
     }
   ],
   "scheduled": [],
   "published": [
+    {
+      "slug": "personal-na-proizvodstvo-i-sklad-zakryt-pik",
+      "title": "Персонал на производство и склад в Тольятти: как закрыть пиковую нагрузку",
+      "url": "https://rp63.ru/blog/personal-na-proizvodstvo-i-sklad-zakryt-pik/",
+      "date": "2026-12-04"
+    },
     {
       "slug": "autsorsing-ili-shtat-chto-vygodnee",
       "title": "Аутсорсинг рабочего персонала или найм в штат: что выгоднее",
