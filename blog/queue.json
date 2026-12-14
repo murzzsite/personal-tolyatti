@@ -11,14 +11,6 @@
       "preview_url": "https://rp63.ru/blog/preview/1396275021e4/kak-zakazat-gruzchikov-na-smenu-tolyatti/"
     },
     {
-      "slug": "personal-na-meropriyatie-montazh-demontazh",
-      "path": "articles/personal-na-meropriyatie-montazh-demontazh.md",
-      "title": "Персонал на мероприятие в Тольятти: монтаж, работа на площадке и демонтаж",
-      "description": "Грузчики и помощники на мероприятие в Тольятти: как спланировать монтаж и демонтаж, сколько людей заказать, что указать в заявке и сколько стоит.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://rp63.ru/blog/preview/68d8a375faf3/personal-na-meropriyatie-montazh-demontazh/"
-    },
-    {
       "slug": "uborka-snega-s-territorii-tolyatti-brigada",
       "path": "articles/uborka-snega-s-territorii-tolyatti-brigada.md",
       "title": "Уборка снега с территории в Тольятти: как заранее собрать рабочих на зиму",
@@ -29,6 +21,12 @@
   ],
   "scheduled": [],
   "published": [
+    {
+      "slug": "personal-na-meropriyatie-montazh-demontazh",
+      "title": "Персонал на мероприятие в Тольятти: монтаж, работа на площадке и демонтаж",
+      "url": "https://rp63.ru/blog/personal-na-meropriyatie-montazh-demontazh/",
+      "date": "2026-12-14"
+    },
     {
       "slug": "personal-na-proizvodstvo-i-sklad-zakryt-pik",
       "title": "Персонал на производство и склад в Тольятти: как закрыть пиковую нагрузку",
