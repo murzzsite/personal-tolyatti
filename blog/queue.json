@@ -1,6 +1,6 @@
 {
   "site": "https://rp63.ru",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "awaiting": [
     {
       "slug": "kak-zakazat-gruzchikov-na-smenu-tolyatti",
@@ -9,18 +9,16 @@
       "description": "Как заказать грузчиков и разнорабочих на смену в Тольятти: что указать в заявке, сколько стоит час, как проверить поставщика и что делать при невыходе.",
       "reading_time": "10 мин чтения",
       "preview_url": "https://rp63.ru/blog/preview/1396275021e4/kak-zakazat-gruzchikov-na-smenu-tolyatti/"
-    },
-    {
-      "slug": "uborka-snega-s-territorii-tolyatti-brigada",
-      "path": "articles/uborka-snega-s-territorii-tolyatti-brigada.md",
-      "title": "Уборка снега с территории в Тольятти: как заранее собрать рабочих на зиму",
-      "description": "Как заказать рабочих на уборку снега и наледи в Тольятти: что входит, как посчитать людей и часы, сколько стоит смена и что подготовить заранее.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://rp63.ru/blog/preview/1719f8893a62/uborka-snega-s-territorii-tolyatti-brigada/"
     }
   ],
   "scheduled": [],
   "published": [
+    {
+      "slug": "uborka-snega-s-territorii-tolyatti-brigada",
+      "title": "Уборка снега с территории в Тольятти: как заранее собрать рабочих на зиму",
+      "url": "https://rp63.ru/blog/uborka-snega-s-territorii-tolyatti-brigada/",
+      "date": "2026-12-23"
+    },
     {
       "slug": "personal-na-meropriyatie-montazh-demontazh",
       "title": "Персонал на мероприятие в Тольятти: монтаж, работа на площадке и демонтаж",
